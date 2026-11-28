@@ -1,0 +1,250 @@
+D-TECH BUSINESS PORTAL
+SERVICES AND SUBSCRIPTION PLANS
+================================
+
+OVERVIEW
+--------
+The D-TECH Business Portal is a complete business-management system for companies
+that need to manage customers, products, quotations, invoices, payments,
+licenses, contracts, bank statements, financial reports, and business documents.
+
+Each public business account has its own isolated records. Data is separated by
+business account, so users can manage only the clients, documents, transactions,
+and settings belonging to their own company.
+
+CORE SERVICES AVAILABLE IN THE SYSTEM
+-------------------------------------
+
+1. Dashboard and Business Overview
+   - View total clients and active licenses.
+   - View today's, weekly, monthly, yearly, and total revenue.
+   - View recent activity and business status information.
+   - Follow an interactive onboarding and profile-completion guide.
+   - Switch between light and dark themes.
+
+2. Client Management
+   - Add, view, edit, search, and delete clients.
+   - Store company details, registration and VAT numbers, industry, website,
+     addresses, contact people, email, phone, preferred contact method, and notes.
+   - Assign billing and technical contacts.
+   - Mark clients by status.
+   - Keep all client data isolated to the user's business account.
+
+3. Product and Service Management
+   - Create and manage products or services.
+   - Store version, description, features, setup fees, monthly fees, annual fees,
+     and status.
+   - Select products and services when creating quotations and invoices.
+
+4. Quotation Management
+   - Create professional quotations with line items.
+   - Select a client and add quantities, prices, discounts, and VAT.
+   - Track quotation status as Draft, Sent, Accepted, or Declined.
+   - Set quotation dates and expiry dates.
+   - Add notes and terms.
+   - Generate and download branded PDF quotations.
+   - Convert accepted quotations into invoices, with line items and totals carried over.
+   - Share quotation summaries through WhatsApp.
+
+5. Invoice Management
+   - Create invoices for clients and selected products or services.
+   - Calculate line totals, discounts, VAT, and invoice totals.
+   - Support South African VAT-inclusive pricing and a 15% VAT option.
+   - Track Unpaid, Partially Paid, Paid, and Overdue statuses.
+   - Set invoice dates and payment due dates.
+   - Generate and download professional PDF invoices.
+   - Add recurring or split-payment terms where supported.
+   - Create an invoice directly from a quotation.
+   - Share invoice summaries through WhatsApp.
+
+6. Payment Management
+   - Record EFT, cash, card, or other payments.
+   - Link payments to clients and, when available, invoices.
+   - Store payment date, amount, reference, and notes.
+   - View payment history.
+   - Generate downloadable payment receipts.
+   - Update invoice payment status from recorded payments.
+
+7. Contract Management
+   - Create and manage software license, service, and other contract records.
+   - Store contract title, type, date, status, and complete contract content.
+   - Track Draft, Pending Signature, Active, and Expired contracts.
+   - Generate contract PDFs for download.
+
+8. License Management
+   - Record software or service licenses for clients.
+   - Link licenses to clients and products.
+   - Store license keys, plan type, dates, notes, and status.
+   - View active licenses from the dashboard.
+
+9. Bank CSV Upload and Reconciliation
+   - Upload CSV bank statements from FNB, Capitec, Standard Bank, Nedbank,
+     Absa, and custom or Excel CSV formats.
+   - Detect date, amount, money-in/money-out, and description columns.
+   - Match bank deposits to unpaid invoice references.
+   - Mark matched invoices as paid.
+   - Detect duplicate transactions.
+   - Separate income, expenses, and unassigned transactions.
+   - Review matches and duplicates before posting.
+   - Post reconciled transactions to the financial ledger.
+
+10. Auto-Categorization and Financial Rules
+    - Create rules that match transaction descriptions containing a specific phrase.
+    - Automatically assign matching transactions to accounting categories.
+    - Apply rules to bank CSV uploads.
+    - Learn and reuse vendor classifications during reconciliation.
+
+11. Financials and Accounting Reports
+    - Record income, expenses, cost of goods sold, and other transactions.
+    - View total inflow, total outflow, net cashflow or profit, and transaction totals.
+    - Generate an Income Statement / Profit and Loss PDF.
+    - Generate a Balance Sheet PDF.
+    - Prepare South African tax and filing summaries.
+    - Configure a financial-year start month.
+    - Create SARS and CIPC-oriented reports and summaries.
+
+12. Business Settings and PDF Branding
+    - Configure the business name, logo, contact details, address, and website.
+    - Configure WhatsApp and email details.
+    - Store CIPC registration information and SARS VAT information.
+    - Configure EFT banking details for invoices.
+    - Choose a primary brand color.
+    - Choose supported PDF template styles.
+    - Add payment terms and document defaults.
+
+13. PDF Document Generation
+    - Generate PDFs directly in the browser without server-side document storage.
+    - Download or preview quotations, invoices, receipts, contracts, financial
+      statements, and reports.
+    - On Android and iOS, use native file storage and sharing through the
+      mobile app where the generated document can be saved or sent.
+
+14. WhatsApp and Communication
+    - Open WhatsApp with a ready-prepared quotation or invoice summary.
+    - Use the configured business WhatsApp number and contact details.
+
+15. Account, Security, and System Features
+    - Register and sign in to an individual business account.
+    - Use secure bearer-token sessions.
+    - Automatically expire inactive session tokens after 30 days.
+    - Use password hashing with salt and PBKDF2-SHA-256.
+    - Keep records isolated between business accounts.
+    - Back navigation, responsive mobile layouts, dark mode, API caching, and
+      automatic cache invalidation after changes.
+    - Web and native Android/iOS use through Capacitor.
+
+SUBSCRIPTION PLANS
+------------------
+
+FREE PLAN
+Price: R0 per month
+
+Included:
+- Up to 5 active client records.
+- Up to 5 product or service records.
+- Up to 10 quotations and invoices combined per calendar month.
+- Core dashboard access.
+- Client and product management.
+- Quotation and invoice creation.
+- PDF downloads and previews.
+- Basic business settings and branding details.
+- Payment and receipt recording.
+- Standard PDF layout.
+- D-TECH watermark or branding on generated documents.
+
+Locked:
+- Contracts.
+- Licenses.
+- Custom PDF template styles.
+- Premium export features.
+- Premium dashboard export.
+- Bulk delete for quotations and invoices.
+
+
+PRO PLAN
+Monthly price: R49
+3-month price: R135
+Yearly price: R490
+
+Includes everything in Free, plus:
+- Up to 50 client records.
+- Up to 50 product or service records.
+- Unlimited quotations and invoices.
+- Full Contracts module.
+- Full Licenses module.
+- Custom logo and PDF brand-color support.
+- Corporate, Executive, and Creative PDF template choices.
+- No D-TECH watermark on generated documents.
+- Week and month revenue dashboard cards.
+- Higher limits for growing businesses.
+- Access to the advanced modules that are available to paid plans.
+
+The backend blocks additional Free-plan limits for Pro users. Existing records
+above the Pro limits are frozen until the account is upgraded or the records are
+reduced below the allowed limits.
+
+
+BUSINESS / PREMIUM PLAN
+Monthly price: R129
+3-month price: R350
+Yearly price: R1,290
+
+Includes everything in Pro, plus:
+- Unlimited client records.
+- Unlimited product and service records.
+- Unlimited quotations and invoices.
+- Bank statement CSV upload and reconciliation.
+- Auto-categorization rules for financial transactions.
+- Full Financials module.
+- Income Statement / Profit and Loss reports.
+- Balance Sheet reports.
+- SARS and CIPC-oriented financial reports.
+- Advanced tax and filing tools.
+- Custom PDF templates.
+- Data export to CSV.
+- Dashboard data export.
+- Bulk delete for quotations and invoices.
+- No D-TECH watermark.
+- Full access to the system's advanced business and financial suite.
+
+
+FEATURE COMPARISON
+------------------
+Feature                              Free       Pro       Premium
+---------------------------------  ---------  --------  --------
+Client records                        5         50      Unlimited
+Product and service records           5         50      Unlimited
+Monthly quotation/invoice documents  10      Unlimited  Unlimited
+Dashboard                             Basic      Extended  Full
+Contracts                         Not included  Included  Included
+Licenses                          Not included  Included  Included
+Custom PDF templates              Not included  Included   Included
+Custom logo and brand color         Basic       Included  Included
+D-TECH document branding            Yes          No         No
+CSV bank reconciliation          Not included  Not included  Included
+Auto-categorization rules        Not included  Not included  Included
+Financials and reports           Not included  Not included  Included
+SARS/CIPC reports                Not included  Not included  Included
+CSV and dashboard exports        Not included  Not included  Included
+Bulk delete documents            Not included  Not included  Included
+
+
+BILLING AND UPGRADE BEHAVIOR
+----------------------------
+- Free is the default plan for newly registered accounts.
+- Monthly, 3-month, and yearly billing options are available for Pro and Premium.
+- Upgrades are processed through Yoco Checkout.
+- Successful payments update the subscription plan and billing duration.
+- Subscription status and limits are checked on the server.
+- Downgrading from Premium or Pro to Free or from Premium to Pro applies the
+  limits of the new plan. Existing records above a lower plan's limits may need
+  to be removed or the account upgraded again before more records can be created.
+
+NOTES
+-----
+- Quotation and invoice monthly limits on the Free plan are combined.
+- "Unlimited" in the Pro and Premium plans means unlimited by the application
+  subscription limits, subject to normal platform and Cloudflare storage limits.
+- The public SaaS plan rules and backend limits are enforced independently.
+- PDF branding and file content depend on the business settings saved in the
+  account.
